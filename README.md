@@ -1,78 +1,101 @@
 # 🏥 Zero-Shot Prompts for Hospital Operations
-### 🤖 Applying Prompt Engineering in Healthcare Management
 
-**Course:** Prompt Engineering, AI & Machine Learning  
+### 🤖 Prompt Engineering, AI & Machine Learning | Lab 1.2
+
 **Program:** MBA Healthcare Management  
 **Institution:** Chitkara Business School, Chitkara University  
-**Day:** Day 1 – Zero-Shot Prompting  
 **Author:** Athrv Arora
 
 ---
 
-## 🌟 Project Overview
+## 📌 Project Overview
 
-Zero-shot prompting is a Prompt Engineering technique in which an AI model is given a task without any prior examples.
+This project demonstrates how **Zero-Shot Prompting** can be used to perform common hospital management and administrative tasks using AI.
 
-In this project, I explored how clear and structured instructions can help AI perform different hospital operations and administrative tasks.
+Zero-shot prompting means giving an AI model a task without providing examples of the expected answer.
 
-I used the **R-T-C-F-C framework** to design effective prompts and compared weak prompts with strong prompts to understand how prompt quality affects AI-generated outputs.
+The project explores five practical applications of AI in hospital operations and compares simple prompts with improved, structured prompts.
 
-### 🧠 What is R-T-C-F-C?
+## 🎯 Project Objectives
 
-| Component | Meaning | Purpose |
+- Understand the concept of Zero-Shot Prompting.
+- Create prompts for real-world healthcare management tasks.
+- Improve prompt quality using the R-T-C-F-C framework.
+- Explore how AI can support hospital operations.
+- Evaluate and document AI-generated responses.
+
+## 🏥 Five Healthcare Applications
+
+| No. | Application | Purpose |
 |---|---|---|
-| 🎭 R | Role | Define who the AI should act as. |
-| 🎯 T | Task | Clearly explain what the AI needs to do. |
-| 🏥 C | Context | Provide relevant hospital-related information. |
-| 📝 F | Format | Specify the expected output structure. |
-| 🚫 C | Constraints | Define limitations and rules to follow. |
+| 1 | Bed Occupancy Rate | Explain a hospital operations KPI |
+| 2 | NABH News Summary | Summarise healthcare quality information |
+| 3 | Patient Complaint Classification | Categorise patient feedback |
+| 4 | Pre-surgery Instruction Translation | Translate instructions into simple Hindi |
+| 5 | TPA Email Drafting | Draft an email for delayed cashless claim approval |
+
+## 🧠 Prompt Engineering Framework
+
+The improved prompts follow the **R-T-C-F-C framework**:
+
+- **R – Role:** Define the AI's role.
+- **T – Task:** Explain what the AI needs to do.
+- **C – Context:** Provide relevant background information.
+- **F – Format:** Specify the expected output format.
+- **C – Constraints:** Set limitations and instructions.
+
+This structure helps make prompts more specific, relevant and consistent.
+
+## ⚙️ Project Workflow
+
+1. Select a hospital-related operational task.
+2. Write a basic zero-shot prompt.
+3. Improve the prompt using R-T-C-F-C.
+4. Run both prompts using an AI tool with the same input.
+5. Compare the generated responses.
+6. Record the evaluation scores in the Excel prompt log.
+
+## 📂 Project Files
+
+| File | Description |
+|---|---|
+| `Zero_Shot_Prompts_Hospital_Operations.docx` | Complete documentation of five weak and improved prompts |
+| `prompts.md` | Markdown version of the prompt collection |
+| `Zero_Shot_Prompt_Log.xlsx` | Prompt log and evaluation score sheet |
+| `README.md` | Project overview and documentation |
+
+## 📊 Evaluation Criteria
+
+AI responses can be evaluated on a scale of 1–5 using these criteria:
+
+- Accuracy
+- Relevance
+- Clarity
+- Completeness
+- Following instructions
+
+**Note:** Scores should be based on actual AI-generated responses. Do not treat illustrative scores as verified experimental results.
+
+## 🛡️ Responsible AI Use in Healthcare
+
+- AI-generated information should be reviewed before practical use.
+- Patient fasting instructions must be confirmed by the treating or anaesthesia team.
+- Patient and claim details should be protected.
+- AI should not invent hospital data, medical instructions or accreditation claims.
+- Complaint classification should support, not replace, human investigation.
+
+## 🛠️ Tools Used
+
+- ChatGPT
+- Microsoft Word
+- Microsoft Excel
+- GitHub
+- Prompt Engineering
+
+## 📚 Learning Outcome
+
+Through this project, I practised designing structured zero-shot prompts and explored how AI can assist with hospital administration, patient experience, healthcare communication and operational efficiency.
 
 ---
 
-## 🎯 The Five Hospital Operations Tasks
-
-I designed and tested five zero-shot prompting tasks based on practical healthcare management scenarios.
-
-| No. | Task | Weak Prompt | Strong Prompt |
-|---|---|---|---|
-| 1 | Bed Occupancy Rate | Explain bed occupancy rate. | Explain bed occupancy rate to front-desk staff using simple language, a formula, and a practical hospital example. |
-| 2 | NABH News Summary | Summarise this news. | Summarise the given NABH-related news paragraph into five important points using simple language for MBA Healthcare Management students. |
-| 3 | Patient Complaint Classification | Classify this complaint. | Act as a hospital operations manager and classify the patient complaint into a suitable category with High, Medium, or Low priority and a brief reason. |
-| 4 | Medical Instruction Translation | Translate into Hindi. | Translate the given fasting instructions into simple, patient-friendly Hindi or Punjabi while preserving the original medical meaning and timings. |
-| 5 | TPA Email Drafting | Write an email to TPA. | Act as a hospital billing executive and draft a professional email to a Third-Party Administrator (TPA) regarding a delayed insurance claim. Include a subject, claim details, reason for follow-up, and request for an update. |
-
----
-
-## 📊 Weak vs Strong Prompt Evaluation
-
-Each prompt was evaluated on a scale of 1 to 5 based on clarity, relevance, accuracy, completeness, and output format.
-
-| Task | Weak Score | Strong Score |
-|---|---:|---:|
-| Explain Bed Occupancy Rate | 2/5 | 4/5 |
-| Summarise NABH News | 2/5 | 4/5 |
-| Classify Patient Complaint | 2/5 | 4/5 |
-| Translate Fasting Instructions | 2/5 | 4/5 |
-| Email TPA About Delayed Claim | 2/5 | 4/5 |
-| **Average Score** | **2/5** | **4/5** |
-
-**Scoring System:**
-- ⭐ 1 = Poor
-- ⭐⭐ 2 = Below Average
-- ⭐⭐⭐ 3 = Average
-- ⭐⭐⭐⭐ 4 = Good
-- ⭐⭐⭐⭐⭐ 5 = Excellent
-
-*Note: These are sample practice scores based on the scoring values in the Day 1 lab notebook. They should be treated as provisional until confirmed against the actual outputs.*
-
----
-
-## ⭐ Best Strong Prompt – Patient Complaint Classification
-
-One of my strongest prompts was designed for classifying patient complaints in hospital operations.
-
-**Prompt:**
-
-> **Role:** You areering can support hospital administration, improve communication, and simplify routine healthcare management tasks.
-
-#ZeroShotPrompting #PromptEngineering #HealthcareAI #HospitalOperations #MBAHealthcareManagement #ChitkaraUniversity #ArtificialIntelligence #GenerativeAI #ChatGPT #HealthcareInnovation
+**⭐ Key Takeaway:** A well-structured prompt can help AI generate clearer, more relevant and useful responses for healthcare management tasks.
