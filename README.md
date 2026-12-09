@@ -49,13 +49,21 @@ Each prompt was evaluated on a scale of 1 to 5 based on clarity, relevance, accu
 
 | Task | Weak Score | Strong Score |
 |---|---:|---:|
-| Explain Bed Occupancy Rate | ___ / 5 | ___ / 5 |
-| Summarise NABH News | ___ / 5 | ___ / 5 |
-| Classify Patient Complaint | ___ / 5 | ___ / 5 |
-| Translate Fasting Instructions | ___ / 5 | ___ / 5 |
-| Email TPA About Delayed Claim | ___ / 5 | ___ / 5 |
+| Explain Bed Occupancy Rate | 2/5 | 4/5 |
+| Summarise NABH News | 2/5 | 4/5 |
+| Classify Patient Complaint | 2/5 | 4/5 |
+| Translate Fasting Instructions | 2/5 | 4/5 |
+| Email TPA About Delayed Claim | 2/5 | 4/5 |
+| **Average Score** | **2/5** | **4/5** |
 
-*Note: Scores should be filled in after testing both prompts using the same AI model.*
+**Scoring System:**
+- ⭐ 1 = Poor
+- ⭐⭐ 2 = Below Average
+- ⭐⭐⭐ 3 = Average
+- ⭐⭐⭐⭐ 4 = Good
+- ⭐⭐⭐⭐⭐ 5 = Excellent
+
+*Note: These are sample practice scores based on the scoring values in the Day 1 lab notebook. They should be treated as provisional until confirmed against the actual outputs.*
 
 ---
 
@@ -65,95 +73,6 @@ One of my strongest prompts was designed for classifying patient complaints in h
 
 **Prompt:**
 
-> **Role:** You are an experienced Hospital Operations Manager.
->
-> **Task:** Analyse and classify the given patient complaint.
->
-> **Context:** A multispeciality hospital receives different complaints related to waiting time, staff behaviour, billing, cleanliness, facilities, and patient services.
->
-> **Format:** Provide the output in the following structure:
-> - Category: Relevant complaint category
-> - Priority: High / Medium / Low
-> - Reason: One-line explanation
-> - Suggested Action: One practical corrective action.
->
-> **Constraints:**
-> - Use only the information provided in the complaint.
-> - Do not assume additional facts.
-> - Keep the response short and professional.
-> - Assign priority according to the potential impact on patient safety and hospital services.
->
-> **Input:** Patient complains that the discharge process took 4 hours.
-
----
-
-## 📚 What I Learned
-
-- Learned that zero-shot prompting allows AI to perform tasks without providing examples.
-- Understood how the R-T-C-F-C framework improves prompt clarity and output quality.
-- Discovered that specific roles, context, formats, and constraints help generate more accurate and relevant healthcare-related responses.
-- Understood the importance of comparing weak and strong prompts through systematic evaluation.
-
----
-
-## 📂 Project Files
-
-| File Name | Description |
-|---|---|
-| 📄 `prompts.md` | Collection of all five strong zero-shot prompts, ready to reuse. |
-| 📊 `Zero_Shot_Prompt_Log.xlsx` | Excel sheet containing weak vs strong prompt comparisons and evaluation scores. |
-
----
-
-## 🛠️ Tools & Technologies
-
-- 🤖 ChatGPT – AI-generated responses and prompt testing.
-- 🧠 Prompt Engineering – Zero-shot prompting techniques.
-- 📊 Microsoft Excel – Prompt evaluation and logging.
-- 🏥 Healthcare Operations – Real-world hospital administrative scenarios.
-
----
-
-## 🎓 Skills Demonstrated
-
-- Zero-Shot Prompting
-- R-T-C-F-C Framework
-- Prompt Design and Optimisation
-- Healthcare Administration
-- Hospital Operations Management
-- Patient Complaint Classification
-- Medical Communication
-- Prompt Evaluation and Logging
-
-**Course Learning Outcome:** CLO02
-
----
-
-## 🤖 AI Usage Declaration
-
-AI-generated outputs were created using **ChatGPT**.
-
-The prompts were designed and tested as part of my learning activity. Prompt comparisons and evaluation scores were recorded by me.
-
----
-
-## 🚀 Future Scope
-
-Zero-shot prompting can be extended to several hospital management activities:
-
-- Automated patient complaint analysis.
-- OPD waiting-time explanation.
-- Discharge delay classification.
-- Insurance claim follow-up communication.
-- Hospital performance reporting.
-- Patient feedback summarisation.
-
----
-
-### 🙌 Final Takeaway
-
-**"Better instructions lead to better AI responses."**
-
-This activity helped me understand how Prompt Engineering can support hospital administration, improve communication, and simplify routine healthcare management tasks.
+> **Role:** You areering can support hospital administration, improve communication, and simplify routine healthcare management tasks.
 
 #ZeroShotPrompting #PromptEngineering #HealthcareAI #HospitalOperations #MBAHealthcareManagement #ChitkaraUniversity #ArtificialIntelligence #GenerativeAI #ChatGPT #HealthcareInnovation
