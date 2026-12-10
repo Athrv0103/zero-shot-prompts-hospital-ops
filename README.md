@@ -1,101 +1,163 @@
 # 🏥 Zero-Shot Prompts for Hospital Operations
 
-### 🤖 Prompt Engineering, AI & Machine Learning | Lab 1.2
+### Applying Prompt Engineering in Healthcare Management
 
-**Program:** MBA Healthcare Management  
+![Healthcare](https://img.shields.io/badge/Domain-Healthcare-blue)
+![Prompt Engineering](https://img.shields.io/badge/Technique-Zero--Shot-purple)
+![Lab](https://img.shields.io/badge/Lab-1.2-green)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
+**Course:** Prompt Engineering, AI & Machine Learning  
+**Programme:** MBA Healthcare Management  
 **Institution:** Chitkara Business School, Chitkara University  
+**Framework:** R-T-C-F-C  
 **Author:** Athrv Arora
 
 ---
 
-## 📌 Project Overview
+## 📌 1. Project Overview
 
-This project demonstrates how **Zero-Shot Prompting** can be used to perform common hospital management and administrative tasks using AI.
+This project explores the use of **zero-shot prompting** to perform common hospital management tasks using Generative AI.
 
-Zero-shot prompting means giving an AI model a task without providing examples of the expected answer.
+Five healthcare-related tasks were selected and tested using two approaches:
 
-The project explores five practical applications of AI in hospital operations and compares simple prompts with improved, structured prompts.
+- **Weak Prompt:** A short and less-specific instruction.
+- **Strong Prompt:** A structured instruction designed using the R-T-C-F-C framework.
 
-## 🎯 Project Objectives
+The objective was to understand how prompt structure, context, output format and constraints influence AI-generated responses in healthcare operations.
 
-- Understand the concept of Zero-Shot Prompting.
-- Create prompts for real-world healthcare management tasks.
-- Improve prompt quality using the R-T-C-F-C framework.
-- Explore how AI can support hospital operations.
-- Evaluate and document AI-generated responses.
+## 🎯 2. Project Objectives
 
-## 🏥 Five Healthcare Applications
+- Understand the concept of zero-shot prompting.
+- Compare weak and structured prompts.
+- Apply prompt engineering to real-world hospital management scenarios.
+- Improve the clarity and relevance of AI-generated responses.
+- Evaluate prompt performance using a 5-point scoring scale.
+- Understand the importance of privacy and safety constraints in healthcare.
 
-| No. | Application | Purpose |
+## 🧠 3. R-T-C-F-C Framework
+
+The strong prompts were designed using five components:
+
+| Component | Meaning | Purpose |
 |---|---|---|
-| 1 | Bed Occupancy Rate | Explain a hospital operations KPI |
-| 2 | NABH News Summary | Summarise healthcare quality information |
-| 3 | Patient Complaint Classification | Categorise patient feedback |
-| 4 | Pre-surgery Instruction Translation | Translate instructions into simple Hindi |
-| 5 | TPA Email Drafting | Draft an email for delayed cashless claim approval |
+| R | Role | Defines the AI's role |
+| T | Task | Explains what the AI must do |
+| C | Context | Provides relevant background |
+| F | Format | Specifies the expected output |
+| C | Constraints | Sets limitations and instructions |
 
-## 🧠 Prompt Engineering Framework
+This framework helps convert vague instructions into clear, structured prompts.
 
-The improved prompts follow the **R-T-C-F-C framework**:
+## 📝 4. Healthcare Tasks Covered
 
-- **R – Role:** Define the AI's role.
-- **T – Task:** Explain what the AI needs to do.
-- **C – Context:** Provide relevant background information.
-- **F – Format:** Specify the expected output format.
-- **C – Constraints:** Set limitations and instructions.
+Five practical hospital operations scenarios were selected.
 
-This structure helps make prompts more specific, relevant and consistent.
+| No. | Task | Healthcare Application |
+|---|---|---|
+| 1 | Explain Bed Occupancy Rate | Hospital operations and staff training |
+| 2 | Summarise Public NABH News | Healthcare quality and accreditation |
+| 3 | Classify a Patient Complaint | Patient experience management |
+| 4 | Translate Pre-surgery Fasting Instructions | Patient communication |
+| 5 | Draft Email to TPA for Delayed Cashless Claim | Hospital insurance desk |
 
-## ⚙️ Project Workflow
+## 📊 5. Prompt Evaluation – Scores Out of 5
 
-1. Select a hospital-related operational task.
-2. Write a basic zero-shot prompt.
-3. Improve the prompt using R-T-C-F-C.
-4. Run both prompts using an AI tool with the same input.
-5. Compare the generated responses.
-6. Record the evaluation scores in the Excel prompt log.
+Each task was evaluated using a 5-point scoring scale.
 
-## 📂 Project Files
+| No. | Healthcare Task | Weak Prompt | Strong Prompt |
+|---|---|---:|---:|
+| 1 | Explain Bed Occupancy Rate | 2/5 | 5/5 |
+| 2 | Summarise Public NABH News | 2/5 | 5/5 |
+| 3 | Classify a Patient Complaint | 2/5 | 5/5 |
+| 4 | Translate Pre-surgery Fasting Instructions | 2/5 | 4/5 |
+| 5 | Draft Email to TPA | 2/5 | 5/5 |
+| **Average** | **Overall Score** | **2.0/5** | **4.8/5** |
 
-| File | Description |
+### 📈 Overall Performance
+
+- Weak Prompt Average: **2.0/5**
+- Strong Prompt Average: **4.8/5**
+- Score Improvement: **2.8 points**
+
+**Key Finding:** Structured prompts achieved higher evaluation scores than the weak prompts in this exercise. Defining the AI's role, task, context, expected format and constraints helped produce more relevant and useful responses.
+
+## 🔍 6. What Improved in Strong Prompts?
+
+| Task | Main Improvement |
 |---|---|
-| `Zero_Shot_Prompts_Hospital_Operations.docx` | Complete documentation of five weak and improved prompts |
-| `prompts.md` | Markdown version of the prompt collection |
-| `Zero_Shot_Prompt_Log.xlsx` | Prompt log and evaluation score sheet |
-| `README.md` | Project overview and documentation |
+| Bed Occupancy Rate | Added a trainer role, beginner-level context, formula and worked example. |
+| NABH News Summary | Added a quality analyst role and instructions to avoid unsupported information. |
+| Patient Complaint Classification | Defined categories, output table and ambiguity-handling instructions. |
+| Hindi Translation | Added patient-friendly language and safeguards against changing medical instructions. |
+| TPA Email | Added a professional email structure, placeholders and patient-data privacy constraints. |
 
-## 📊 Evaluation Criteria
+## 🛠️ 7. Tools Used
 
-AI responses can be evaluated on a scale of 1–5 using these criteria:
+- **ChatGPT / Other LLMs:** Prompt testing and response generation.
+- **Microsoft Excel:** Prompt logging, score recording and performance comparison.
+- **GitHub:** Project documentation and portfolio management.
 
-- Accuracy
-- Relevance
-- Clarity
-- Completeness
-- Following instructions
+## 📁 8. Repository Structure
 
-**Note:** Scores should be based on actual AI-generated responses. Do not treat illustrative scores as verified experimental results.
+```text
+zero-shot-prompts-hospital-ops/
+│
+├── README.md
+│
+└── Zero_Shot_Prompt_Log.xlsx
+```
 
-## 🛡️ Responsible AI Use in Healthcare
+### Excel Workbook Contents
 
-- AI-generated information should be reviewed before practical use.
-- Patient fasting instructions must be confirmed by the treating or anaesthesia team.
-- Patient and claim details should be protected.
-- AI should not invent hospital data, medical instructions or accreditation claims.
-- Complaint classification should support, not replace, human investigation.
+The uploaded workbook contains two sheets:
 
-## 🛠️ Tools Used
+1. **Prompt Log:** Five healthcare tasks, weak prompts, strong R-T-C-F-C prompts, scores and improvement observations.
+2. **Score Summary:** Average weak and strong prompt scores and overall improvement.
 
-- ChatGPT
-- Microsoft Word
-- Microsoft Excel
-- GitHub
-- Prompt Engineering
+## 🏥 9. Healthcare Applications
 
-## 📚 Learning Outcome
+Zero-shot prompting can support several routine hospital management activities:
 
-Through this project, I practised designing structured zero-shot prompts and explored how AI can assist with hospital administration, patient experience, healthcare communication and operational efficiency.
+- Hospital staff training and operational explanations.
+- Summarisation of healthcare quality-related information.
+- Patient feedback classification.
+- Multilingual patient communication.
+- Professional communication with insurance companies and TPAs.
+
+AI-generated information should be reviewed before operational use, particularly when it involves patient instructions or confidential information.
+
+## ⚠️ 10. Limitations
+
+- This project is an educational prompt-engineering exercise.
+- The NABH summarisation prompt requires an actual news paragraph as input.
+- Scores represent the evaluation recorded in the Excel workbook.
+- AI-generated translations of medical instructions must be reviewed by qualified healthcare professionals.
+- No real patient data should be entered into public AI tools.
+
+## 💡 11. Key Learnings
+
+1. Clear instructions help improve AI response quality.
+2. Defining a role makes responses more relevant to the task.
+3. Context helps the AI understand the healthcare scenario.
+4. Specifying an output format makes responses easier to use.
+5. Constraints help reduce unsupported information and protect patient privacy.
+6. Evaluating outputs helps identify differences between weak and strong prompts.
+
+## ✅ 12. Conclusion
+
+This project demonstrated the practical application of zero-shot prompting in hospital operations. By comparing five weak prompts with five structured prompts, the exercise highlighted the value of the R-T-C-F-C framework in improving the usefulness of AI-generated responses.
+
+The project also demonstrated how Generative AI can support routine healthcare management activities while maintaining appropriate human review, patient privacy and safety considerations.
 
 ---
 
-**⭐ Key Takeaway:** A well-structured prompt can help AI generate clearer, more relevant and useful responses for healthcare management tasks.
+### 👨‍💻 Author
+
+**Athrv Arora**  
+MBA Healthcare Management  
+Chitkara Business School, Chitkara University
+
+---
+
+**#PromptEngineering #ZeroShotPrompting #HealthcareManagement #HospitalOperations #AIinHealthcare #GenerativeAI #MBAHealthcare**
